@@ -1,0 +1,36 @@
+<div class="testimonial-wrapper">
+ <h2 class="section-title ">What Our Students Say About Us</h2>
+  <swiper-container
+    slides-per-view="3"
+    space-between="20"
+    loop="true"
+    autoplay-delay="3000"
+    pagination="true"
+  >
+
+    <swiper-slide *ngFor="let t of testimonials">
+
+      <div class="card">
+
+        <div class="quote">“</div>
+
+        <div class="content">
+
+          <img [src]="t.image" alt="student">
+
+          <div class="text">
+            <h4>{{ t.name }}</h4>
+            <p>{{ t.text }}</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </swiper-slide>
+
+  </swiper-container>
+
+</div>
+
+

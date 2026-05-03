@@ -1,0 +1,22 @@
+.news-bar {
+  display: flex;
+  align-items: center;
+  background: #050b15;
+  color: white;
+  padding: 8px 20px; /* 👈 left-right padding increase */
+  margin: 20px 30px; /* 👈 page se gap (left + right) */
+  border-radius: 5px; /* optional nice look */
+  font-weight: bold;
+  width: 75%;
+margin: 5px auto 0 auto;  /* 👈 top = 30px, left-right = auto */
+}
+
+.label {
+  margin-right: 10px;
+  white-space: nowrap;
+}
+
+marquee {
+  flex: 1;
+  color: rgb(119, 119, 116);
+}

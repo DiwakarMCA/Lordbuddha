@@ -1,0 +1,52 @@
+<nav class="navbar">
+  <ul class="nav-list">
+
+    <li><a routerLink="/">Home</a></li>
+
+    <!-- DROPDOWN -->
+    <li class="dropdown" (mouseenter)="openDropdown()" (mouseleave)="closeDropdown()">
+
+      <a href="javascript:void(0)">
+        Institute <span class="arrow"></span>
+      </a>
+
+      <ul class="dropdown-menu" [class.show]="isOpen">
+        <li><a routerLink="/about">About Us</a></li>
+        <li><a routerLink="/vision">Vision & Mission</a></li>
+        <li><a routerLink="/director">Director's Message</a></li>
+        <li><a routerLink="/principal">Principal's Message</a></li>
+        <li><a routerLink="/infrastructure">Infrastructure</a></li>
+        <li><a routerLink="/affiliation">Affiliation</a></li>
+      </ul>
+
+    </li>
+ <li class="dropdown"
+    (mouseenter)="openProgDropdown()"
+    (mouseleave)="closeProgDropdown()">
+
+  <a class="nav-link" role="button">
+    Programmes
+  </a>
+
+  <ul class="dropdown-menu" [class.show]="isProgOpen">
+    <li><a routerLink="/bsc" class="dropdown-item">B.Sc</a></li>
+    <li><a routerLink="/ba" class="dropdown-item">B.A</a></li>
+    <li><a routerLink="/ba-bed" class="dropdown-item">B.A + B.Ed.</a></li>
+    <li><a routerLink="/bsc-bed" class="dropdown-item">B.Sc + B.Ed.</a></li>
+    <li><a routerLink="/msc" class="dropdown-item">M.Sc</a></li>
+    <li><a routerLink="/bca" class="dropdown-item">BCA</a></li>
+  </ul>
+
+</li>
+
+
+    <li><a routerLink="/admission">Admission</a></li>
+    <li><a routerLink="/gallery">Gallery</a></li>
+    <li><a routerLink="/student-section">Student Section</a></li>
+    <li><a routerLink="/ncte-disclosure">NCTE Disclosure</a></li>
+    <li><a routerLink="/itep-documents">ITEP Documents</a></li>
+    <li><a routerLink="/committees">Committees</a></li>
+    <li><a routerLink="/contact">Contact Us</a></li>
+
+  </ul>
+</nav>

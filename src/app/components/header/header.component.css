@@ -1,0 +1,58 @@
+header {
+  width: 100%;
+  font-family: Arial, sans-serif;
+  /* position: sticky; */
+  position: static;
+  top: 0;
+  z-index: 1000;
+}
+
+.top-header {
+  background: #ffffff;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.container {
+  display: flex;
+  justify-content: flex-start; /* 👈 important change */
+  align-items: center;
+  gap: 40px; /* 👈 spacing between logo and text */
+   width: 80%;
+margin: 5px auto 0 auto;
+}
+
+/* Logo */
+.logo {
+  height: 50px;
+}
+
+/* Right section */
+.right {
+  display: flex;
+  gap: 30px; /* 👈 Email & Phone gap */
+  align-items: center;
+}
+
+.item {
+  display: flex;
+  gap: 5px;
+  font-size: 14px;
+}
+
+.item a {
+  color: #000;
+  text-decoration: none;
+}
+
+.item a:hover {
+  text-decoration: underline;
+}
+.text span {
+  display: block;   /* ye line sabse important hai */
+}
+
+.email-text {
+  font-size: 14px;
+  color: #000000;
+}

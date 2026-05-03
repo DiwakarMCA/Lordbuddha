@@ -1,0 +1,23 @@
+.about-section {
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+
+  width: 78%;
+  margin: 0 auto; /* 👈 LEFT = RIGHT equal */
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.about-section h2 {
+  color: #0d47a1;
+  margin-bottom: 15px;
+}
+
+/* Paragraph styling (merged) */
+.about-section p {
+  margin-top: 0;
+  margin-bottom: 1rem; /* 16px spacing */
+  text-align: justify;
+}
