@@ -9,6 +9,9 @@ import { NewsTickerComponent } from './components/news-ticker/news-ticker.compon
 import { TestimonialComponent } from './components/testimonial/testimonial.component';
 import { FooterComponent } from "./components/footer/footer.component";
 
+
+
+
 @Component({
   selector: 'app-root',
   standalone: true,
@@ -16,11 +19,12 @@ import { FooterComponent } from "./components/footer/footer.component";
     AnnouncementBarComponent,
     HeaderComponent,
     NavbarComponent,
-    ImageSliderComponent,
-    AboutCollegeComponent,
-    NewsTickerComponent,
-    TestimonialComponent,
-    FooterComponent
+    // ImageSliderComponent,
+    // AboutCollegeComponent,
+    // NewsTickerComponent,
+    // TestimonialComponent,
+    FooterComponent,
+    RouterOutlet
 ],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css',

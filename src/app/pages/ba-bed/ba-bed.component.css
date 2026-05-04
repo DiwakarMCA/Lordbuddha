@@ -1,0 +1,128 @@
+/* =========================
+   GLOBAL LINK RESET
+========================= */
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+/* visited link fix (white issue stop) */
+a:visited {
+  color: inherit;
+}
+
+/* hover effect */
+a:hover {
+  color: #007bff;
+}
+
+/* active (click hold state) */
+a:active {
+  color: inherit;
+}
+
+/* focus outline remove */
+a:focus {
+  outline: none;
+}
+
+/* =========================
+   ANGULAR ROUTER LINKS
+========================= */
+
+/* active route styling */
+a.router-link-active {
+  color: #007bff !important;
+  font-weight: 600;
+  background: transparent !important;
+}
+
+/* optional: exact active match */
+a.router-link-exact-active {
+  color: #007bff !important;
+  font-weight: 600;
+}
+
+/* =========================
+   YOUR EXISTING CSS (SAFE)
+========================= */
+
+/* Banner */
+.banner {
+  height: 260px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  height: 100%;
+  background: rgba(0, 123, 255, 0.7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.overlay h1 {
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.overlay p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* Content */
+.container {
+  padding: 40px;
+  background: #f5f5f5;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Table Style */
+.info-box {
+  border: 1px solid #ddd;
+}
+
+.row {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+}
+
+.label {
+  width: 25%;
+  background: #f0f0f0;
+  padding: 15px;
+  font-weight: 600;
+}
+
+.value {
+  width: 75%;
+  padding: 15px;
+}
+
+ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .label,
+  .value {
+    width: 100%;
+  }
+}

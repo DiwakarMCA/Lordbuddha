@@ -18,26 +18,42 @@
         <li><a routerLink="/infrastructure">Infrastructure</a></li>
         <li><a routerLink="/affiliation">Affiliation</a></li>
       </ul>
-
     </li>
- <li class="dropdown"
-    (mouseenter)="openProgDropdown()"
-    (mouseleave)="closeProgDropdown()">
-
-  <a class="nav-link" role="button">
-    Programmes
-  </a>
+    
+    <li class="dropdown" (mouseenter)="openProgDropdown()" (mouseleave)="closeProgDropdown()">
+      <a class="nav-link" role="button">
+        Programmes
+      </a>
 
   <ul class="dropdown-menu" [class.show]="isProgOpen">
-    <li><a routerLink="/bsc" class="dropdown-item">B.Sc</a></li>
-    <li><a routerLink="/ba" class="dropdown-item">B.A</a></li>
-    <li><a routerLink="/ba-bed" class="dropdown-item">B.A + B.Ed.</a></li>
-    <li><a routerLink="/bsc-bed" class="dropdown-item">B.Sc + B.Ed.</a></li>
-    <li><a routerLink="/msc" class="dropdown-item">M.Sc</a></li>
-    <li><a routerLink="/bca" class="dropdown-item">BCA</a></li>
-  </ul>
 
-</li>
+  <li>
+    <a routerLink="/bsc" class="dropdown-item custom-item" (click)="isProgOpen = false">B.Sc</a>
+  </li>
+
+  <li>
+    <a routerLink="/ba" class="dropdown-item custom-item" (click)="isProgOpen = false">B.A</a>
+  </li>
+
+  <li>
+    <a routerLink="/ba-bed" class="dropdown-item custom-item" (click)="isProgOpen = false">B.A + B.Ed.</a>
+  </li>
+
+  <li>
+    <a routerLink="/bsc-bed" class="dropdown-item custom-item" (click)="isProgOpen = false">B.Sc + B.Ed.</a>
+  </li>
+
+  <li>
+    <a routerLink="/msc" class="dropdown-item custom-item" (click)="isProgOpen = false">M.Sc</a>
+  </li>
+
+  <li>
+    <a routerLink="/bca" class="dropdown-item custom-item" (click)="isProgOpen = false">BCA</a>
+  </li>
+
+</ul>
+
+    </li>
 
 
     <li><a routerLink="/admission">Admission</a></li>

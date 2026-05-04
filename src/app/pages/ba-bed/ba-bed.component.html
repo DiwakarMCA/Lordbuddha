@@ -1,0 +1,42 @@
+<!-- Banner Section -->
+<div class="banner" [style.background-image]="'url(assets/banner.jpg)'">
+  <div class="overlay">
+    <h1>B.A.-B.Ed.Course</h1>
+    <p>HOME > PROGRAMMES > B.A.-B.Ed COURSE</p>
+  </div>
+</div>
+
+<!-- Content Section -->
+<div class="container">
+  <h2 class="title">B.A. B.Ed. (Integrated)</h2>
+
+  <div class="info-box">
+
+    <div class="row" *ngFor="let item of courseData">
+
+      <!-- Label -->
+      <div class="label">
+        {{ item.label }}
+      </div>
+
+      <!-- Value -->
+      <div class="value">
+
+        <!-- Normal text -->
+        <ng-container *ngIf="!item.list">
+          {{ item.value }}
+        </ng-container>
+
+        <!-- List format -->
+        <ul *ngIf="item.list">
+          <li *ngFor="let li of item.list">
+            {{ li }}
+          </li>
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>
